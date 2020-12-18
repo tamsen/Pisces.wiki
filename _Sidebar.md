@@ -6,6 +6,7 @@
 * [Pisces Release Notes (official builds)](Pisces-Release-Notes-(official-builds))
 
 # 5.3.0
+* [Pisces 5.3.0 Quick Start](Pisces-Quick-Start-5.3.0)
 * [Pisces 5.3.0 Design Document](Pisces-5.2.10-Design-Document)
 * [Pisces 5.3.0 Supported Options](Pisces-5.2.10-Supported-Options)
 * [Scylla 5.3.0 Design Document](Scylla-5.2.10-Design-Document)
