@@ -27,4 +27,4 @@ Please note that exact syntax might change, version to version. The version-spec
 For versions before 5.2.9, the RMxNFilter frequency threshold value was set at 20%, not 35%. So, you would have to append " -RMxNFilter 5,9,0.35" to prior versions for similar performance.
 
 ## Docker Files
-https://github.com/Illumina/Pisces/tree/master/docker
+https://github.com/tamsen/Pisces/tree/master/docker
