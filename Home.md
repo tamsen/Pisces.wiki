@@ -160,8 +160,6 @@ Journal of Clinical Oncology: [Variant detection analysis on FFPE solid tumors u
 
 Simulations on a range of COSMIC variants, including SNVs, MNVs, insertions and deletions < 25 base pairs, suggest overall sensitivity and specificity in the high 90s. 
 
-# Support
-
 
 # Support
 techsupport@illumina.com
