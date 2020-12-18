@@ -1,11 +1,9 @@
 # General
 
 * [Home](Home)
-* [ReadMe](https://github.com/Illumina/Pisces/blob/develop/README.md)
+* [ReadMe](https://github.com/tamsen/Pisces/blob/master/README.md)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Pisces Release Notes (official builds)](Pisces-Release-Notes-(official-builds))
-* [Pisces Team Members](Team-Members)
-
 
 # 5.3.0
 * [Pisces 5.3.0 Design Document](Pisces-5.2.10-Design-Document)
