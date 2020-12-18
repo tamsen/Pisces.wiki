@@ -7,6 +7,18 @@
 * [Pisces Team Members](Team-Members)
 
 
+# 5.3.0
+* [Pisces 5.3.0 Design Document](Pisces-5.2.10-Design-Document)
+* [Pisces 5.3.0 Supported Options](Pisces-5.2.10-Supported-Options)
+* [Scylla 5.3.0 Design Document](Scylla-5.2.10-Design-Document)
+* [Stitcher 5.3.0 Design Document](Stitcher-5.2.10-Design-Document)
+* [VQR 5.3.0 Design Document](VQR-5.2.10-Design-Document)
+* [VennVcf 5.3.0 Design Document](VennVcf-5.2.10-Design-Document)
+* [Gemini 5.3.0 Design Document](Gemini-5.2.10-Design-Document)
+* [AdaptiveGenotyper 5.3.0 Design Document](AdaptiveGenotyper-5.2.10-Design-Document)
+* [Pisces Tools 5.3.0](Pisces-Tools-5.3.0)
+* [Suggested Pipeline Configuration 5.3.0](Suggested-Pipeline-Configuration-5.3.0)
+
 # 5.2.10
 * [Pisces 5.2.10 Design Document](Pisces-5.2.10-Design-Document)
 * [Pisces 5.2.10 Supported Options](Pisces-5.2.10-Supported-Options)
