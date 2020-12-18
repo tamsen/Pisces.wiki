@@ -1,6 +1,9 @@
 
-## Recent preprint
-https://www.biorxiv.org/content/early/2018/04/16/291641
+## The Pisces Paper
+https://academic.oup.com/bioinformatics/article/35/9/1579/5124278
+
+Please cite us:
+
 
 ## Data used in paper
 [https://basespace.illumina.com/s/6vuFN2Cn0Ems](https://basespace.illumina.com/s/6vuFN2Cn0Ems)
@@ -18,9 +21,9 @@ Somatic and germline Pisces settings below were used for the Amplicon data in th
 -bam {Bam} -g {genome folder} -OutFolder {outfolder} -MinVF 0.0005 -SSFilter false -MinBQ 65 -MaxVQ 100 -MinDepthFilter 500 -MinVQ 0 -VQFilter 20 -ReportNoCalls True -CallMNVs False -RMxNFilter 5,9,0.35 -MinDepth 5 -threadbychr true
 
 * High Speed: (To get results on a exome / WGS bam fast as possible)
--bam {Bam} -CallMNVs false -g {genome folder} -gVCF false -OutFolder {outfolder} -ThreadByChr True
+-bam {Bam} -CallMNVs false -g {genome folder} -gVCF false -OutFolder {outfolder} -ThreadByChr True -FilterDuplicates true -EnableSingleStrandFilter true
 
 Please note that exact syntax might change, version to version. The version-specific commands are directly available from the command line help, or from the version-specific wiki page ie, https://github.com/Illumina/Pisces/wiki/Pisces-5.2.7-Supported-Options.
 
 ## Docker Files
-https://github.com/Illumina/Pisces/tree/master/docker
+https://github.com/tamsen/Pisces/tree/master/docker
