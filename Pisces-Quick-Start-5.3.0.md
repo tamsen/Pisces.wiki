@@ -23,7 +23,7 @@ Somatic and germline Pisces settings below were used for the Amplicon data in th
 * High Speed: (To get results on a exome / WGS bam fast as possible)
 -bam {Bam} -CallMNVs false -g {genome folder} -gVCF false -OutFolder {outfolder} -ThreadByChr True -FilterDuplicates true -EnableSingleStrandFilter true 
 
-Please note that exact syntax might change, version to version. The version-specific commands are directly available from the command line help, or from the version-specific wiki page ie, https://github.com/Illumina/Pisces/wiki/Pisces-5.2.9-Supported-Options. 
+Please note that exact syntax might change, version to version. The version-specific commands are directly available from the command line help, or from the version-specific wiki page ie, https://github.com/tamsen/Pisces/wiki/Pisces-5.2.9-Supported-Options. 
 
 For versions before 5.2.9, the RMxNFilter frequency threshold value was set at 20%, not 35%. So, you would have to append " -RMxNFilter 5,9,0.35" to prior versions for similar performance.
 
