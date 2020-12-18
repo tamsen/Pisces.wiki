@@ -1,5 +1,6 @@
 
 Please cite the Pisces publication when using results from this software
+
 [Pisces: An Accurate and Versatile Variant Caller for Somatic and Germline Next-Generation Sequencing Data](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/bty849/5124278)
 
 # Introduction
