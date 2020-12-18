@@ -7,10 +7,10 @@ Welcome to the Pisces Wiki for Pisces 5.3.0+!
 PLEASE NOTE COMMAND LINE CHANGES TO PISCES:
 
 YES (new):
-/path/to/Pisces -bam my.bam -g /HomoSapiens/Homo_sapiens/UCSC/hg19/Sequence/WholeGenomeFasta 
+/path/to/Pisces -bam my.bam -g /genome/blah/WholeGenomeFasta 
 
 NO (deprecated):
-dotnet /path/to/Pisces.dll -bam my.bam -g /HomoSapiens/Homo_sapiens/UCSC/hg19/Sequence/WholeGenomeFasta
+dotnet /path/to/Pisces.dll -bam my.bam -g /genome/blah/WholeGenomeFasta
 
 
 ***
