@@ -1,5 +1,21 @@
 Welcome to the Pisces Wiki for Pisces 5.3.0+!
 
+
+***
+
+
+PLEASE NOTE COMMAND LINE CHANGES TO PISCES:
+
+YES (new):
+/path/to/Pisces -bam my.bam -g /HomoSapiens/Homo_sapiens/UCSC/hg19/Sequence/WholeGenomeFasta 
+
+NO (deprecated):
+dotnet /path/to/Pisces.dll -bam my.bam -g /HomoSapiens/Homo_sapiens/UCSC/hg19/Sequence/WholeGenomeFasta
+
+
+***
+
+
 Pisces is a small variant calling application, tuned for amplicons and enrichment panels. By default, it calls low frequency somatic variants, but it also supports germline calling. Pisces is a "software suite" that has several executables:
 
  * Gemini - Stitches two paired reads together into a single read while also doing local indel realignment
